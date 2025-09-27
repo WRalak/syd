@@ -17,8 +17,8 @@ export default function YiellohExperience() {
             <Image
               src="/yiello.png"
               alt="Yielloh Logo"
-              width={50}
-              height={50}
+              width={24}
+              height={24}
               className="object-contain"
             />
             <h2 className="text-gray-800 text-[14px] font-extrabold">Yielloh</h2>
@@ -33,7 +33,7 @@ export default function YiellohExperience() {
             Role: <span className="font-medium text-gray-800">Designer</span>
           </p>
           <p className="text-gray-800 font-medium text-xs">
-            Yielloh was a <strong>mobile-only microblogging platform,</strong> and my entry point into UI/UX design. As the
+            Yielloh was a <strong>mobile-only microblogging platform,</strong> and my entry point into UI/UX design.  As <br /> the
             sole designer, I was responsible for:
           </p>
           <ul className="list-none space-y-2">
@@ -57,7 +57,7 @@ export default function YiellohExperience() {
             </li>
           </ul>
           <p className="text-gray-800 font-medium text-xs">
-            This experience gave me a strong foundation in <strong>end-to-end product design,</strong> from concept to launch.
+            This experience gave me a strong foundation in <strong>end-to-end product design,</strong> from concept to <br /> launch.
           </p>
         </div>
       </div>

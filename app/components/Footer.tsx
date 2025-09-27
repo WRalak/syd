@@ -1,61 +1,60 @@
-'use client';
+"use client";
 
-import Link from 'next/link';
+import Link from "next/link";
 
-const Footer = () => {
+export default function Footer() {
   return (
     <footer
       className="
-        hidden md:flex 
-        mx-auto md:w-[700px] lg:max-w-4xl xl:max-w-5xl 2xl:max-w-6xl 
-        flex-wrap justify-between items-center gap-4 
-        p-6 md:p-6 
+        w-full mx-auto 
+        py-4 px-6 md:py-10 lg:px-16 xl:px-68 2xl:px-72 
+        flex flex-col md:flex-row flex-wrap justify-between gap-4 
+        max-w-screen-2xl 
         text-xs 
-        transition-colors duration-300
+        bg-white
       "
-      style={{ backgroundColor: 'var(--bg-color)' }}
     >
-      {/* Left side */}
-      <div className="flex flex-wrap items-center gap-x-2 font-medium" style={{ color: 'var(--text-color)' }}>
-        <span>+254 716 909 815</span>
-        <span className="text-blue-500 dark:text-blue-400 text-[10px]">|</span>
-        <span>georgeralak@gmail.com</span>
-        <span className="text-blue-500 dark:text-blue-400 text-[10px]">|</span>
+      {/* Left Side */}
+      <div className="flex flex-wrap items-center gap-x-2 font-medium text-gray-800">
+        <span className=" border-gray-300">+254 716 909 815</span>
+        <span className="text-blue-400 text-[10px]">|</span>
+        <span className=" border-gray-300">georgeralak@gmail.com</span>
+        <span className="text-blue-500 text-[10px]">|</span>
         <a
           href="https://www.linkedin.com/in/george-s-ralak-28051552/"
           target="_blank"
           rel="noopener noreferrer"
-          className="group border-b border-gray-300 dark:border-gray-600 text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
+          className="border-b border-gray-800 text-gray-800 "
         >
           LinkedIn
         </a>
-        <span className="text-blue-500 dark:text-blue-400 text-[10px]">|</span>
+        <span className="text-blue-400 text-[10px]">|</span>
         <a
           href="https://www.behance.net/georgeralak"
           target="_blank"
           rel="noopener noreferrer"
-          className="group border-b border-gray-300 dark:border-gray-600 text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
+          className="border-b border-gray-800 text-gray-800 "
         >
           Behance
         </a>
-        <span className="text-blue-500 dark:text-blue-400 text-[10px]">|</span>
+        <span className="text-blue-500 text-[10px]">|</span>
         <a
           href="https://dribbble.com/sid_ralak"
           target="_blank"
           rel="noopener noreferrer"
-          className="group border-b border-gray-300 dark:border-gray-600 text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
+          className="border-b border-gray-800 text-gray-800 "
         >
           Dribbble
         </a>
       </div>
 
-      {/* Right side */}
-      <div className="text-center md:text-right w-full md:w-auto mt-4 md:mt-0">
-        <p className="font-medium" style={{ color: 'var(--text-color)' }}>
-          Developed by{' '}
+      {/* Right Side */}
+      <div className="text-center md:text-right w-full md:w-auto">
+        <p className="font-medium text-gray-800">
+          Developed by{" "}
           <Link
             href="mailto:wallaceralak@gmail.com"
-            className="text-orange-600 dark:text-orange-400 border-b border-orange-600 dark:border-orange-400 hover:text-orange-700 dark:hover:text-orange-300 transition-colors"
+            className="border-b border-orange-600 text-orange-600 "
           >
             Wallace Ralak
           </Link>
@@ -63,6 +62,4 @@ const Footer = () => {
       </div>
     </footer>
   );
-};
-
-export default Footer;
+}

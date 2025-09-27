@@ -28,9 +28,7 @@ body {
 .text-main {
   color: var(--text-main);
 }
-footer {
-  background: #111; /* this will override Tailwind */
-}
+
 
 
   

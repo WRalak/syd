@@ -256,20 +256,20 @@ export default function PeachCarsShowcase() {
             <h2 className="font-bold text-lg sm:text-xl text-gray-700 mt-6 sm:mt-8 mb-3 sm:mb-4">Peach Cars Website – UX Case Study</h2>
             
             <h3 className="font-bold text-[13px]  text-gray-700 mb-2">Introduction</h3>
-            <p className="mb-4 text-[13px] sm:text-[13px] text-gray-700 font-medium">
+            <p className="mb-4 text-xs text-gray-700 font-medium">
               Peach Cars is a Kenyan online marketplace that simplifies buying and selling used cars. My role as <br className="hidden sm:block" /> the UX/UI Designer involved leading research, design, and testing to create a user-friendly and <br className="hidden sm:block" /> trustworthy platform.
             </p>
             
             <h3 className="font-bold text-[13px] text-gray-700 mt-2 mb-2">My Role & Process</h3>
-            <p className="mb-2 text-[13px] text-gray-700 font-medium">
+            <p className="mb-2 text-xs text-gray-700 font-medium">
               I handled user research, wireframing, prototyping, usability testing, and visual design using Figma. <br className="hidden sm:block" /> The goal was to improve trust, simplify search, and streamline the listing process for sellers.
             </p>
 
             <h3 className="font-bold text-[13px] text-gray-700 mt-8 mb-">Research & Key Insights</h3>
-            <p className="mb-1 text-[13px] text-gray-700 font-medium">
+            <p className="mb-1 text-xs text-gray-700 font-medium">
               Through interviews, surveys, and competitor analysis, I identified major pain points:
             </p>
-            <ul className="list-disc pl-5 mb- text-[13px] text-gray-700 font-medium">
+            <ul className="list-disc pl-5 mb- text-xs text-gray-700 font-medium">
               <li>Buyers lacked trust in listings and had difficulty finding the right cars.</li>
               <li>Sellers found existing platforms confusing and inefficient.</li>
             </ul>
@@ -277,8 +277,8 @@ export default function PeachCarsShowcase() {
               This led to user personas guiding design decisions, ensuring the platform addressed these <br/> concerns.
             </p>
 
-            <h3 className="font-medium text-[13px] text-gray-700 mt-6">Design & Usability Testing</h3>
-            <ul className="list-disc pl-5 mb-4  text-[13px] text-gray-700 font-medium">
+            <h3 className="font-bold text-[13px] text-gray-700 mt-6">Design & Usability Testing</h3>
+            <ul className="list-disc pl-5 mb-6  text-xs text-gray-700 font-medium">
               <li>
                 I created wireframes, prototypes, and high-fidelity UI with a clean, modern look and easy <br  /> navigation.
               </li>
@@ -290,22 +290,22 @@ export default function PeachCarsShowcase() {
            
 
             <h3 className="font-bold text-[13px] text-gray-700 mb-2">Challenges & Solutions</h3>
-            <ul className="list-disc pl-5 mb-4 text-[13px] text-gray-700 font-medium space-y-1">
+            <ul className="list-disc pl-5 mb-4 text-xs text-gray-700 font-medium space-y-1">
               <li><>Establishing Trust:</> Added verification badges and inspection reports.</li>
               <li><>Balancing Buyer & Seller Needs:</> Designed separate, intuitive pathways for both.</li>
               <li><>Optimizing for Mobile & Low Bandwidth:</> Used a mobile-first approach with lightweight images.</li>
             </ul>
 
             <h3 className="font-bold text-[13px] text-gray-700 mb-2">Results & Impact</h3>
-            <ul className="list-disc pl-5 text-[13px] text-gray-700 font-medium mb-4 space-y-1">
+            <ul className="list-disc pl-5 text-xs text-gray-700 font-medium mb-4 space-y-1">
               <li>User engagement improved (4+ min session duration, lower bounce rates).</li>
               <li>Listings and inquiries increased, exceeding initial targets.</li>
               <li>Positive feedback from users on ease of use and transparency.</li>
               <li>Business growth, contributing to increased funding and market traction.</li>
             </ul>
 
-            <h3 className="font-medium text-[13px] text-gray-800 mt-7 ">Conclusion</h3>
-            <p className="mt-4 text-[13px] text-gray-700 font-medium">
+            <h3 className="font-bold text-sm text-gray-800 mt-7 ">Conclusion</h3>
+            <p className="mt-4 text-xs text-gray-700 font-medium">
               This project reinforced the power of user-centered design and iterative  testing in solving real-world <br /> pain points. By focusing on trust and simplicity,  Peach Cars became a more accessible and effective <br /> car marketplace.
             </p>
           </div>

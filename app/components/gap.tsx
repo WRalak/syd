@@ -260,7 +260,7 @@ export default function GapstackShowcase() {
             
             <div className="text-xs md:text-[13px] mb-6">
               <strong>About Gapstack:</strong>
-              <p className="text-xs md:text-[13px] font-medium">Gapstack is a supply chain and trade financing platform designed to help banks and financial <br /> institutions streamline their trade financing processes. The platform aims to reduce manual <br /> inefficiencies, enhance automation, and provide a seamless experience for financial professionals <br /> managing trade finance operations.</p>
+              <p className="text-xs md:text-[13px] font-medium mt-2">Gapstack is a supply chain and trade financing platform designed to help banks and financial <br /> institutions streamline their trade financing processes. The platform aims to reduce manual <br /> inefficiencies, enhance automation, and provide a seamless experience for financial professionals <br /> managing trade finance operations.</p>
             </div>
 
             <p className="text-sm md:text-[14px] font-semibold mb-2">
